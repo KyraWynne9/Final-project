@@ -8,9 +8,9 @@ let pencil = canvas.getContext("2d"); // This gives you the drawing context, lik
 let toolbox = new Toolbox();
 
 //make some states to go to.
-let game = new Game();
-let gameOver = new GameOver();
-let title = new Title();
+let game = new Game(canvas, pencil);
+let gameOver = new GameOver(canvas, pencil);
+let title = new Title(canvas, pencil);
 
 let state = title;
 
